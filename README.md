@@ -1,5 +1,7 @@
 # support-email-to-ticket-py
 
+[![Tests](https://github.com/jPdeveloper26/support-email-to-ticket-py/actions/workflows/tests.yml/badge.svg)](https://github.com/jPdeveloper26/support-email-to-ticket-py/actions/workflows/tests.yml)
+
 The Python version of [support-email-to-ticket](https://github.com/jPdeveloper26/support-email-to-ticket): a command-line tool that turns a raw customer support email into a structured, validated ticket using the Claude API.
 
 > **How this was built:** Juan Mojica defined the problem and the ticket fields from his work in WordPress support, and asked for the same tool in Python to compare the two languages. Claude (Anthropic's AI model) wrote the code and tests, and Juan reviewed them.
